@@ -1,0 +1,30 @@
+why python is called as dyanamically typed langauge
+run time it decides datatypes.
+
+.python interpreted language
+.phyton compiler as well as interpreter
+
+when same number assigned then same memory assigned becuz it is temporary memory used 
+number nor assigned new memory is created.
+
+
+
+*what is typecasting???????
+conversation of value from one data type to another datatype
+
+val1 = input("Enter value for val1:")
+val2 = input("Enter value for val2:")
+
+val1" + "val2")
+output:2 + 2=22
+input function by default only accepts string values
+
+val1 = int(input("Enter value for val1:"))
+val2 = int(input("Enter value for val2:"))
+print(val1 + val2)
+output: 2 + 2=4
+put input into int. 
+
+this is the requirement of typecasting.
+
+
